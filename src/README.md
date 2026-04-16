@@ -9,9 +9,9 @@ MICRO API permet de récupérer l'intégralité des données d'un tableau ou un 
 
 ### Fonctionnalités principales
 
-- Affichage de tout les elements du tableau : Affiche l'id, le nom et le statut de tout les éléments du tableau.
+- Affichage de tous les éléments du tableau : Affiche l'id, le nom et le statut de tous les éléments du tableau.
 
-- Affichage d'un element du tableau : Affiche l'id, le nom et le status d'un seul élement du tableau via sont ID mis dans l'URL.
+- Affichage d'un élément du tableau : Affiche l'id, le nom et le statut d'un seul élément du tableau via son ID mis dans l'URL.
 
 
 ## Stack Technique
@@ -36,9 +36,9 @@ Pour ce projet clonez ce dépôt : `git clone https://github.com/D-Barbier/ecf-d
 
 Ce projet est entièrement conteneurisé. Assurez-vous d'avoir Docker installé sur votre machine.
 
-1. Le terminal ouvert faite les commandes ci-dessous
- 1. docker build -t micro_api . (permet de crée une image nommée micro_api sur docker à partir du Dockerfile)
- 2. docker run -d -it -p 80:80 --name container_micro_api micro_api (permet de crée et demarré un container nommée container_micro_api à partir de l'image micro_api)
+1. Le terminal ouvert faites les commandes ci-dessous
+ 1. docker build -t micro_api . (permet de créer une image nommée micro_api sur docker à partir du Dockerfile)
+ 2. docker run -d -it -p 80:80 --name container_micro_api micro_api (permet de créer et demarrer un containeur nommé container_micro_api à partir de l'image micro_api)
 3. http://localhost Pour afficher tous les éléments
 4. http://localhost/?id=1 Pour afficher 1 seul élément (id valides = 1 ou 2 ou 3)
 
